@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="MurciaGram: inspiración visual sobre el patrimonio histórico, natural y gastronómico de los municipios de la Región de Murcia.">
+
+  <!-- Open Graph básico -->
+  <meta property="og:title" content="MurciaGram – Inspiración visual de la Región de Murcia">
+  <meta property="og:description" content="Descubre el patrimonio histórico, natural y gastronómico de los municipios de la Región de Murcia.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+
+  <title>MurciaGram – Patrimonio y municipios de la Región de Murcia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>MurciaGram</h1>
+    <p>Patrimonio histórico, natural y gastronómico de la Región de Murcia</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Navegación principal">
+    <ul>
+      <li><a href="#galeria">Explorar</a></li>
+      <li><a href="#cartagena">Histórico</a></li>
+      <li><a href="#aguilas">Natural</a></li>
+      <li><a href="#calasparra">Gastronomía</a></li>
+    </ul>
+  </nav>
+
+  <aside class="sidebar" aria-label="Municipios de la Región de Murcia">
+    <h2>Municipios</h2>
+    <ul>
+      <li><a href="#lorca">Lorca</a></li>
+      <li><a href="#cartagena">Cartagena</a></li>
+      <li><a href="#calasparra">Calasparra</a></li>
+      <li><a href="#aguilas">Águilas</a></li>
+      <li><a href="#caravaca">Caravaca de la Cruz</a></li>
+      <li><a href="#jumilla">Jumilla</a></li>
+    </ul>
+  </aside>
+
+  <main id="galeria" class="gallery">
+    <!-- Tarjeta 1: Lorca -->
+    <article id="lorca" class="pin-card" data-municipio="lorca" data-orden="1">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">
+          <img src="assets/img/lorca-desktop.jpg" alt="Castillo y patrimonio histórico de Lorca">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Lorca: conocida como la Ciudad del Sol por su castillo medieval, plazas barrocas y Semana Santa.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-lorca" class="like-toggle" aria-label="Marcar Lorca como me gusta">
+            <label for="like-lorca" class="btn-like" data-action="like" aria-label="Me gusta en Lorca">♥</label>
+            <a class="pin-external" href="https://www.lorca.es" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Lorca">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Lorca</h2>
+      </footer>
+    </article>
+
+    <!-- Tarjeta 2: Cartagena -->
+    <article id="cartagena" class="pin-card" data-municipio="cartagena" data-orden="2">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/cartagena-mobile.jpg">
+          <img src="assets/img/cartagena-desktop.jpg" alt="Teatro romano y puerto de Cartagena" loading="lazy">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Cartagena: puerto natural del Mediterráneo con legado fenicio, romano y modernista.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-cartagena" class="like-toggle" aria-label="Marcar Cartagena como me gusta">
+            <label for="like-cartagena" class="btn-like" data-action="like" aria-label="Me gusta en Cartagena">♥</label>
+            <a class="pin-external" href="https://www.cartagena.es" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Cartagena">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Cartagena</h2>
+      </footer>
+    </article>
+
+    <!-- Tarjeta 3: Calasparra -->
+    <article id="calasparra" class="pin-card" data-municipio="calasparra" data-orden="3">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/calasparra-mobile.jpg">
+          <img src="assets/img/calasparra-desktop.jpg" alt="Entrada al Santuario de la Esperanza en Calasparra" loading="lazy">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Calasparra: arroz con Denominación de Origen, rutas junto al Segura y el Santuario de la Esperanza.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-calasparra" class="like-toggle" aria-label="Marcar Calasparra como me gusta">
+            <label for="like-calasparra" class="btn-like" data-action="like" aria-label="Me gusta en Calasparra">♥</label>
+            <a class="pin-external" href="https://www.calasparra.org" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Calasparra">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Calasparra</h2>
+      </footer>
+    </article>
+
+    <!-- Tarjeta 4: Águilas -->
+    <article id="aguilas" class="pin-card" data-municipio="aguilas" data-orden="4">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/aguilas-mobile.jpg">
+          <img src="assets/img/aguilas-desktop.jpg" alt="Calas y litoral de Águilas" loading="lazy">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Águilas: costa de calas vírgenes, castillo de San Juan de las Águilas y tradición marinera.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-aguilas" class="like-toggle" aria-label="Marcar Águilas como me gusta">
+            <label for="like-aguilas" class="btn-like" data-action="like" aria-label="Me gusta en Águilas">♥</label>
+            <a class="pin-external" href="https://www.aguilas.es" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Águilas">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Águilas</h2>
+      </footer>
+    </article>
+
+    <!-- Tarjeta 5: Caravaca de la Cruz -->
+    <article id="caravaca" class="pin-card" data-municipio="caravaca" data-orden="5">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/caravaca-mobile.jpg">
+          <img src="assets/img/caravaca-desktop.jpg" alt="Castillo de Caravaca de la Cruz" loading="lazy">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Caravaca de la Cruz: ciudad santa coronada por el Santuario de la Vera Cruz y conocida por los Caballos del Vino.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-caravaca" class="like-toggle" aria-label="Marcar Caravaca de la Cruz como me gusta">
+            <label for="like-caravaca" class="btn-like" data-action="like" aria-label="Me gusta en Caravaca de la Cruz">♥</label>
+            <a class="pin-external" href="https://www.caravacadelacruz.es" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Caravaca de la Cruz">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Caravaca de la Cruz</h2>
+      </footer>
+    </article>
+
+    <!-- Tarjeta 6: Jumilla -->
+    <article id="jumilla" class="pin-card" data-municipio="jumilla" data-orden="6">
+      <figure class="pin-media">
+        <picture>
+          <source media="(width <= 600px)" srcset="assets/img/jumilla-mobile.jpg">
+          <img src="assets/img/jumilla-desktop.jpg" alt="Castillo de Jumilla" loading="lazy">
+        </picture>
+
+        <figcaption class="pin-overlay">
+          <p class="pin-desc">Jumilla: tierra de vinos con Denominación de Origen y un castillo que domina el casco histórico.</p>
+          <div class="pin-actions">
+            <input type="checkbox" id="like-jumilla" class="like-toggle" aria-label="Marcar Jumilla como me gusta">
+            <label for="like-jumilla" class="btn-like" data-action="like" aria-label="Me gusta en Jumilla">♥</label>
+            <a class="pin-external" href="https://www.jumilla.org" target="_blank" rel="noopener noreferrer" aria-label="Web oficial de Jumilla">↗</a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <footer class="pin-footer">
+        <h2>Jumilla</h2>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>MurciaGram · Consejería de Turismo de la Región de Murcia</p>
+  </footer>
+</body>
+</html>
